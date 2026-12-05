@@ -10,7 +10,7 @@
 	"id": "roadhogstudios.morebackgrounds",
 	"name": "More Backgrounds",
 	"version": "v1.0.0",
-	"developers": "Arrhythmiagamer23",
+	"developers": ["Arrhythmiagamer23"],
 	"description": "https://remina.ps.fhgdps.com/",
 	"links": {
 		"source": "https://github.com/Arrhythmiagamer23/GDPS-2.3-Extension"
