@@ -1,5 +1,5 @@
 {
-	"geode": "6.0.0",
+	"geode": "6.1.0",
 	"early-load": true,
 	"gd": {
 		"win": "2.2091",
@@ -10,18 +10,18 @@
 	"id": "roadhogstudios.morebackgrounds",
 	"name": "More Backgrounds",
 	"version": "v1.0.0",
-	"developers": "Arrhythmiagamer23",
+	"developers": ["Arrhythmiagamer23"],
 	"description": "https://remina.ps.fhgdps.com/",
 	"links": {
 		"source": "https://github.com/Arrhythmiagamer23/GDPS-2.3-Extension"
 	},
 	"dependencies": {
 		"geode.node-ids": {
-			"version": ">=v1.23.3",
+			"version": ">=v1.24.1",
 			"required": false
 		},
 		"prevter.imageplus": {
-			"version": ">=v1.0.3",
+			"version": ">=v1.2.3",
 			"required": false
 		},
 		"uproxide.happy_textures": {
@@ -37,9 +37,21 @@
 			"required": true
 		}
 	},
-	"api": {
-		"include": [
-			"resources/**/**/*.*"
-		]
+	"resources": {
+		"files": [
+			"resources/*.png",
+			"resources/*.fnt",
+			"resources/*.plist"
+		],
+		"sprites": [
+			"resources/*.png",
+			"resources/*.fnt",
+			"resources/*.plist"
+		],
+		"spritesheets": {
+			"spritesheet": [
+				"assets/frames/**/**/*.png"
+			]
+		}
 	}
 }
