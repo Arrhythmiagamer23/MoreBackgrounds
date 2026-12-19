@@ -3529,3 +3529,11 @@ build/geode-deps/uproxide.happy_textures/resources/uproxide.happy_textures/borde
 build/geode-deps/uproxide.happy_textures/resources/uproxide.happy_textures/commentBorder-hd.png
 build/geode-deps/uproxide.happy_textures/resources/uproxide.happy_textures/commentBorder-uhd.png
 build/geode-deps/uproxide.happy_textures/resources/uproxide.happy_textures/commentBorder.png
+build/_deps/arc-src
+build/_deps/asp2-src
+build/_deps/bindings-src
+build/_deps/fmt-src
+build/_deps/json-src
+build/_deps/nontype_functional-src
+build/_deps/result-src
+build/_deps/tuliphook-src
