@@ -3538,3 +3538,4 @@ build/_deps/nontype_functional-src
 build/_deps/result-src
 build/_deps/tuliphook-src
 build/_deps/bindings-subbuild/.ninja_lock
+build/_deps/fmt-subbuild/.ninja_lock
